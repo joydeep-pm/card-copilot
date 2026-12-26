@@ -1,0 +1,5660 @@
+{
+  "version": "2026-12-25-atlas-milestones",
+  "schema_version": 1,
+  "cards": [
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Infinia Metal Edition",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 12500,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 800000,
+          "bonus_type": "points",
+          "bonus_value": 5000,
+          "period": "annual",
+          "description": "Spend 8L annually for 5000 bonus reward points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia",
+        "last_verified": "2026-02-14",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Regalia Gold",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 2500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Diners Club Black",
+      "card_type": "Credit",
+      "network": "Diners",
+      "annual_fee": 10000,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 500000,
+          "bonus_type": "points",
+          "bonus_value": 5000,
+          "period": "annual",
+          "description": "Spend 5L annually for 5000 bonus reward points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/hdfc-diners-club-black",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Millennia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1000,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 100000,
+          "bonus_type": "cashback",
+          "bonus_value": 1000,
+          "period": "quarterly",
+          "description": "Spend 1L in a quarter for Rs 1000 cashback"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/millennia-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Swiggy Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "MoneyBack+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/moneyback-plus",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Sapphiro",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 6500,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 600000,
+          "bonus_type": "points",
+          "bonus_value": 6000,
+          "period": "annual",
+          "description": "Spend 6L annually for 6000 bonus points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.icicibank.com/card/credit-cards/sapphiro-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Amazon Pay Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.icicibank.com/card/credit-cards/amazon-pay-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Emeralde",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 12000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.icicibank.com/card/credit-cards/icici-bank-emeralde-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Coral",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.icicibank.com/card/credit-cards/icici-coral-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Rubyx",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 3000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.icicibank.com/card/credit-cards/icici-rubyx-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "SBI",
+      "card_name": "Elite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 4999,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 200000,
+          "bonus_type": "points",
+          "bonus_value": 2000,
+          "period": "quarterly",
+          "description": "Spend 2L in a quarter for 2000 bonus points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sbicard.com/en/personal/credit-cards/travel-fuel/sbi-card-elite.page",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "SBI",
+      "card_name": "SimplyCLICK",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 100000,
+          "bonus_type": "voucher",
+          "bonus_value": 2000,
+          "period": "annual",
+          "description": "Spend 1L annually for Rs 2000 Amazon voucher"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "SBI",
+      "card_name": "SimplySAVE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sbicard.com/en/personal/credit-cards/shopping/simplysave-sbi-card.page",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "SBI",
+      "card_name": "Cashback",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 999,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sbicard.com/en/personal/credit-cards/cashback/sbi-card-cashback.page",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "SBI",
+      "card_name": "Air India Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 4999,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sbicard.com/en/personal/credit-cards/travel-fuel/air-india-sbi-signature-card.page",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Magnus",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 12500,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 1500000,
+          "bonus_type": "points",
+          "bonus_value": 25000,
+          "period": "annual",
+          "description": "Spend 15L annually for 25000 bonus EDGE points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Reserve",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 50000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-reserve-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Flipkart Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axis-bank-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "ACE Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/ace-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Atlas Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 5000,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 300000,
+          "bonus_type": "points",
+          "bonus_value": 2500,
+          "period": "annual",
+          "description": "Spend 3L annually for 2,500 EDGE Miles"
+        },
+        {
+          "type": "spend_threshold",
+          "threshold": 750000,
+          "bonus_type": "points",
+          "bonus_value": 2500,
+          "period": "annual",
+          "description": "Spend 7.5L annually for 2,500 more EDGE Miles (5,000 in total)"
+        },
+        {
+          "type": "spend_threshold",
+          "threshold": 1500000,
+          "bonus_type": "points",
+          "bonus_value": 5000,
+          "period": "annual",
+          "description": "Spend 15L annually for 5,000 more EDGE Miles (10,000 in total)"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "MY ZONE Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.axisbank.com/retail/cards/credit-card/my-zone-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Platinum Travel Card",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 5000,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 190000,
+          "bonus_type": "voucher",
+          "bonus_value": 10000,
+          "period": "annual",
+          "description": "Spend 1.9L annually for Rs 10,000 travel voucher"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-card/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Gold Card",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 9000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.americanexpress.com/in/credit-cards/gold-card/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "SmartEarn",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.americanexpress.com/in/credit-cards/smartearn/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "811 Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-811-credit-card.html",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "League Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 999,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-credit-card.html",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "White Reserve",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 10000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Legend",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 10000,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 400000,
+          "bonus_type": "points",
+          "bonus_value": 4000,
+          "period": "annual",
+          "description": "Spend 4L annually for 4000 bonus points"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Pinnacle",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 2999,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.indusind.com/in/en/personal/cards/credit-card/pinnacle-credit-card.html",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "Shoprite",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.rblbank.com/credit-cards/shoprite",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "Bajaj Finserv",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.rblbank.com/credit-cards/bajaj-finserv",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "Cashback Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 750,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hsbc.co.in/credit-cards/products/cashback/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "Live+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Ultimate",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 5000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sc.com/in/credit-cards/ultimate/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "DigiSmart",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.sc.com/in/credit-cards/digismart/",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Reserv",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 50000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.yesbank.in/personal-banking/yes-private/yes-bank-reserv-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "ACE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.yesbank.in/personal-banking/cards/credit-cards/yes-ace-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "LIT Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": "https://www.aubank.in/personal-banking/credit-card/lit-credit-card",
+        "last_verified": "2026-02-14"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Infinia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Infinia Metal",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Diners Club Black Metal Edition",
+      "card_type": "Credit",
+      "network": "Diners",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Diners ClubMiles",
+      "card_type": "Credit",
+      "network": "Diners",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Diners Club Privilege",
+      "card_type": "Credit",
+      "network": "Diners",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Regalia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "MoneyBack Plus",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Freedom",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Tata Neu Infinity",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Tata Neu Plus",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Swiggy",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "UPI RuPay",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "IndianOil",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Marriott Bonvoy",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "IRCTC",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Paytm",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Business Regalia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "BizBlack Metal",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "BizPower",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Atlas",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [
+        {
+          "type": "spend_threshold",
+          "threshold": 300000,
+          "bonus_type": "points",
+          "bonus_value": 2500,
+          "period": "annual",
+          "description": "Spend 3L annually for 2,500 EDGE Miles"
+        },
+        {
+          "type": "spend_threshold",
+          "threshold": 750000,
+          "bonus_type": "points",
+          "bonus_value": 2500,
+          "period": "annual",
+          "description": "Spend 7.5L annually for 2,500 more EDGE Miles (5,000 in total)"
+        },
+        {
+          "type": "spend_threshold",
+          "threshold": 1500000,
+          "bonus_type": "points",
+          "bonus_value": 5000,
+          "period": "annual",
+          "description": "Spend 15L annually for 5,000 more EDGE Miles (10,000 in total)"
+        }
+      ],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Burgundy Private",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Olympus",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Horizon",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Select",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Privilege",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "My Zone",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "My Zone Easy",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Neo",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "ACE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Airtel",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Flipkart",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "IndianOil Premium",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "IOCL Easy Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Pride Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Aura",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Vistara Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Kwik",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "My Wings",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "FreeCharge",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Health",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Platinum Every Day Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "ELITE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "PRIME",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "PULSE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "AURUM",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "CASHBACK",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "SimplyCLICK",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "SimplySAVE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "BPCL Octane",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "IRCTC SBI Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "Air India SBI Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "Club Vistara SBI Prime",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "SBI Card",
+      "card_name": "SBI Card Unnati",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Diamant",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Emeralde Private Metal",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Amazon Pay",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Adani One Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "MakeMyTrip Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "HPCL Super Saver",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "Premier",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "TravelOne",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "reward_source": "UI_UX user-provided comparison sheets",
+        "reward_last_updated": "2026-02-18",
+        "reward_confidence": "heuristic",
+        "reward_notes": "Mapped merchant-level screenshots to app category-level rates; verify against issuer terms before production."
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "Visa Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Platinum Card",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Platinum Travel",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Membership Rewards Credit Card",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "SmartEarn Credit Card",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Platinum Reserve",
+      "card_type": "Credit",
+      "network": "Amex",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Tiger",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Nexxt",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Celesta",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "EazyDiner Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Avios Visa Infinite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Platinum RuPay",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Pioneer",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "Club Vistara Explorer",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "FIRST Private",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "Diamond Reserve",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "Gaj",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "Ashva",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "Mayura",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "FIRST WOW!",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "FIRST WOW! Black",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "IndiGo IDFC FIRST Dual",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Zenith+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "LIT",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "ixigo AU",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18",
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "NIL",
+        "annual_fee_raw": "NIL",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "2%",
+        "benefits_raw": "Domestic + International + Railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/au-small-finance-bank/"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Altura Plus",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Xcite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Xcite Ultra",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Vetta",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "NOMO",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "Kosmo",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "InstaPay RuPay",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Privy League Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Urbane Gold",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Delight Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "PVR INOX Kotak Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Cashback+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Air+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "World Safari",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "Paisabazaar Duet",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "MoneyTap",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Smart",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Platinum Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Manhattan",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Super Value Titanium",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "EaseMyTrip",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Emirates World",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Priority Visa Infinite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Eterna",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Tiara",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Premier",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Easy",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Select",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "HPCL Energie",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "IRCTC Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Snapdeal BOBCARD",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "BOBCARD",
+      "card_name": "Prime",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "RuPay Platinum",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "RuPay Select",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "RuPay Millennial",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "Visa Gold",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "Visa Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "Visa Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "Rakshak RuPay Platinum",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Punjab National Bank",
+      "card_name": "Rakshak RuPay Select",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Canara Bank",
+      "card_name": "Visa Signature Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Canara Bank",
+      "card_name": "RuPay Select Credit Card",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Canara Bank",
+      "card_name": "MasterCard World Credit Card",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Canara Bank",
+      "card_name": "Visa Platinum Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Union Bank of India",
+      "card_name": "RuPay Platinum Credit Card",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Bank of India",
+      "card_name": "Visa Platinum International Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "Federal Bank",
+      "card_name": "Scapia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "image_url": null,
+        "official_url": null,
+        "last_verified": "2026-02-18"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Tata Neu Infinity HDFC Bank Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.015,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "Zero/LTF",
+        "annual_fee_raw": "₹1499+GST/LTF",
+        "reward_rate_min_raw": "1.5%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "Domestic + International lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hdfc-bank/"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "Tata Neu Plus HDFC Bank Credit Card",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹499+GST/LTF",
+        "annual_fee_raw": "₹499+GST/LTF",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hdfc-bank/"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "PhonePe HDFC Bank Uno Credit Card",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹499+GST",
+        "annual_fee_raw": "₹499+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "2%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hdfc-bank/"
+      }
+    },
+    {
+      "issuer": "HDFC Bank",
+      "card_name": "PhonePe HDFC Bank Ultimo Credit Card",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹999+GST",
+        "annual_fee_raw": "₹999+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hdfc-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank Horizon",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 3000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹3000+GST",
+        "annual_fee_raw": "₹3000+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "Domestic + International lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank Cashback",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1000+GST",
+        "annual_fee_raw": "₹1000+GST",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "7%",
+        "benefits_raw": "",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Flipkart Axis Bank",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "7.5%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank Privilege",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "2%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Airtel Axis Bank",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "25%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank MY Zone",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.004,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500",
+        "annual_fee_raw": "₹500",
+        "reward_rate_min_raw": "0.4%",
+        "reward_rate_max_raw": "0.4%",
+        "benefits_raw": "Domestic lounge, Paytm Movies offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank Neo",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.001,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.1%",
+        "reward_rate_max_raw": "0.1%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "Axis Bank Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.003,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1000+GST",
+        "annual_fee_raw": "₹1000+GST",
+        "reward_rate_min_raw": "0.3%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "milestone rewards, Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Axis Bank",
+      "card_name": "IndianOil Axis Bank Premium",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 1000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.006,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1000+GST",
+        "annual_fee_raw": "₹1000+GST",
+        "reward_rate_min_raw": "0.6%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/axis-bank/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "BoB Premier",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "2.5%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "BoB Cashback",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹499+GST",
+        "annual_fee_raw": "₹499+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "BoB Eterna",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 2499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0075,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹2499+GST",
+        "annual_fee_raw": "₹2499+GST",
+        "reward_rate_min_raw": "0.75%",
+        "reward_rate_max_raw": "4.75%",
+        "benefits_raw": "milestone rewards, Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "HPCL BoB ENERGIE",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.003,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹499+GST",
+        "annual_fee_raw": "₹499+GST",
+        "reward_rate_min_raw": "0.3%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "SNAPDEAL BoB",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 249,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹249+GST",
+        "annual_fee_raw": "₹249+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "BoB Easy",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "1.25%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "Bank of Baroda",
+      "card_name": "BoB Select",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 750,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.002,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹750+GST",
+        "annual_fee_raw": "₹750+GST",
+        "reward_rate_min_raw": "0.2%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/bank-of-baroda/"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "HSBC TravelOne",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 4999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹4999+GST",
+        "annual_fee_raw": "₹4999+GST",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, golf",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hsbc/"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "HSBC Visa Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.013000000000000001,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "1.3%",
+        "reward_rate_max_raw": "1.3%",
+        "benefits_raw": "milestone rewards, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hsbc/"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "HSBC Live+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.015,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹999+GST",
+        "annual_fee_raw": "₹999+GST",
+        "reward_rate_min_raw": "1.5%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hsbc/"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "HSBC Premier",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 20000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.03,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹12,000+GST",
+        "annual_fee_raw": "₹20,000+GST",
+        "reward_rate_min_raw": "3%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hsbc/"
+      }
+    },
+    {
+      "issuer": "HSBC",
+      "card_name": "HSBC Cashback",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.015,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹999+GST",
+        "annual_fee_raw": "₹999+GST",
+        "reward_rate_min_raw": "1.5%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/hsbc/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "Times Black ICICI Bank",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 20000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹20,000+GST",
+        "annual_fee_raw": "₹20,000+GST",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "2.5%",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "ICICI Emeralde Private Metal",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 12499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.03,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹12,499+GST",
+        "annual_fee_raw": "₹12,499+GST",
+        "reward_rate_min_raw": "3%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "ICICI Coral",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "0.75%",
+        "benefits_raw": "milestone rewards, Domestic lounge, railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "ICICI Rubyx",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 2000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹3000+GST",
+        "annual_fee_raw": "₹2000+GST",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "milestone rewards, Domestic lounge, railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "ICICI Emeralde",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 12000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹12,000+GST",
+        "annual_fee_raw": "₹12,000+GST",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "MakeMyTrip ICICI Signature",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0075,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹2500+GST",
+        "annual_fee_raw": "NIL",
+        "reward_rate_min_raw": "0.75%",
+        "reward_rate_max_raw": "2.1%",
+        "benefits_raw": "Domestic + International lounge, railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "ICICI Bank",
+      "card_name": "ICICI HPCL Super Saver",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/icici-bank/"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "IDFC FIRST HPCL Power+",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 199,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.003,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹199+GST",
+        "annual_fee_raw": "₹199+GST",
+        "reward_rate_min_raw": "0.3%",
+        "reward_rate_max_raw": "3.5%",
+        "benefits_raw": "None",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/idfc-first-bank/"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "IndiGo IDFC FIRST",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 4999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹4999+GST",
+        "annual_fee_raw": "₹4999+GST",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "milestone rewards",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/idfc-first-bank/"
+      }
+    },
+    {
+      "issuer": "IDFC FIRST Bank",
+      "card_name": "IDFC FIRST Mayura",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 5999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.008,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹5999+GST",
+        "annual_fee_raw": "₹5999+GST",
+        "reward_rate_min_raw": "0.8%",
+        "reward_rate_max_raw": "1.6%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/idfc-first-bank/"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "IndusInd Avios Infinite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 5000,
+      "reward_rules": [],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹10,000+GST",
+        "annual_fee_raw": "₹5,000+GST",
+        "reward_rate_min_raw": "Airmiles",
+        "reward_rate_max_raw": "Airmiles",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, meet & greet",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/indusind-bank/"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "IndusInd Tiger",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0%",
+        "reward_rate_max_raw": "1.3%",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/indusind-bank/"
+      }
+    },
+    {
+      "issuer": "IndusInd Bank",
+      "card_name": "IndusInd Platinum RuPay",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.006999999999999999,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.7%",
+        "reward_rate_max_raw": "0.7%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/indusind-bank/"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Kotak League Platinum",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "0.5%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/kotak-bank/"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Kotak IndiGo 6E Rewards XL",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1500+GST",
+        "annual_fee_raw": "₹1500+GST",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "6%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/kotak-bank/"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Kotak IndiGo 6E Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 700,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹700+GST",
+        "annual_fee_raw": "₹700+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "None",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/kotak-bank/"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Indian Oil Kotak",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 449,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹449+GST",
+        "annual_fee_raw": "₹449+GST",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/kotak-bank/"
+      }
+    },
+    {
+      "issuer": "Kotak Mahindra Bank",
+      "card_name": "Myntra Kotak",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0125,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "1.25%",
+        "reward_rate_max_raw": "7.5%",
+        "benefits_raw": "milestone rewards, Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/kotak-bank/"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "IndianOil RBL",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/rbl-bank/"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "IndianOil RBL XTRA",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 1500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1500+GST",
+        "annual_fee_raw": "₹1500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "7.5%",
+        "benefits_raw": "milestone rewards, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/rbl-bank/"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "RBL Platinum Maxima Plus",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 2500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹2500+GST",
+        "annual_fee_raw": "₹2500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "2.5%",
+        "benefits_raw": "milestone rewards, Domestic lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/rbl-bank/"
+      }
+    },
+    {
+      "issuer": "RBL Bank",
+      "card_name": "RBL Shoprite RuPay",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹500+GST",
+        "annual_fee_raw": "₹500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "18%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/rbl-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "HSBC RuPay Cashback Credit Card",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹499+GST",
+        "annual_fee_raw": "₹499+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "Domestic + International lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Standard Chartered Smart",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 499,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "Zero",
+        "annual_fee_raw": "₹499+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "2%",
+        "benefits_raw": "None",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Standard Chartered Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0017000000000000001,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "Zero",
+        "annual_fee_raw": "₹1000+GST",
+        "reward_rate_min_raw": "0.17%",
+        "reward_rate_max_raw": "1.3%",
+        "benefits_raw": "milestone rewards, Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Standard Chartered EaseMyTrip",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 350,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹350+GST",
+        "annual_fee_raw": "₹350+GST",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "20%",
+        "benefits_raw": "Domestic + International lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Standard Chartered Platinum Rewards",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 250,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.001,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹250+GST/LTF",
+        "annual_fee_raw": "₹250+GST/LTF",
+        "reward_rate_min_raw": "0.1%",
+        "reward_rate_max_raw": "0.8%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Standard Chartered",
+      "card_name": "Standard Chartered Ultimate",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 5000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹5000+GST",
+        "annual_fee_raw": "₹5000+GST",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "3.3%",
+        "benefits_raw": "Domestic + International lounge, golf, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/standard-chartered-bank/"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Yes Bank Select",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 399,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹399+GST",
+        "annual_fee_raw": "₹399+GST",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/yes-bank/"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Yes Bank Marquee",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 4999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0125,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹9999+GST",
+        "annual_fee_raw": "₹4999+GST",
+        "reward_rate_min_raw": "1.25%",
+        "reward_rate_max_raw": "4.5%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer, golf, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/yes-bank/"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Yes Bank Ace",
+      "card_type": "Credit",
+      "network": "Mastercard",
+      "annual_fee": 399,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹399+GST",
+        "annual_fee_raw": "₹399+GST",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/yes-bank/"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Yes Bank Reserv",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 1999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0075,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1999+GST",
+        "annual_fee_raw": "₹1999+GST",
+        "reward_rate_min_raw": "0.75%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/yes-bank/"
+      }
+    },
+    {
+      "issuer": "Yes Bank",
+      "card_name": "Yes Bank ELITE",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹999+GST/LTF",
+        "annual_fee_raw": "₹999+GST/LTF",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "1.5%",
+        "benefits_raw": "Domestic + International lounge, BookMyShow offer, golf, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/yes-bank/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex Membership Rewards",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 4500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1000+GST",
+        "annual_fee_raw": "₹4500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "milestone rewards, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex Gold Charge",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 4500,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹1000+GST",
+        "annual_fee_raw": "₹4500+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "7%",
+        "benefits_raw": "milestone rewards, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex Platinum Travel",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 5000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.006,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "Zero/₹3500+GST",
+        "annual_fee_raw": "₹5000+GST",
+        "reward_rate_min_raw": "0.6%",
+        "reward_rate_max_raw": "8.5%",
+        "benefits_raw": "milestone rewards, Domestic lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex Platinum Reserve",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 10000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹10,000+GST",
+        "annual_fee_raw": "₹10,000+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "2%",
+        "benefits_raw": "milestone rewards, Domestic + International lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex SmartEarn",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 495,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹495+GST",
+        "annual_fee_raw": "₹495+GST",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "milestone rewards",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "American Express",
+      "card_name": "Amex Platinum Charge",
+      "card_type": "Credit",
+      "network": "American Express",
+      "annual_fee": 60000,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0125,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹60,000+GST",
+        "annual_fee_raw": "₹60,000+GST",
+        "reward_rate_min_raw": "1.25%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "Domestic + International lounge, golf",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/american-express/"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "AU Zenith+",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 7999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹7999+GST/LTF",
+        "annual_fee_raw": "₹7999+GST/LTF",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "milestone rewards, Domestic + International + Railway lounge, BookMyShow offer, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/au-small-finance-bank/"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "AU Xcite Ace",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "Domestic lounge, railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/au-small-finance-bank/"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "AU Vetta",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 2999,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.005,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "₹2999+GST/LTF",
+        "annual_fee_raw": "₹2999+GST/LTF",
+        "reward_rate_min_raw": "0.5%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "milestone rewards, Domestic + International + Railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/au-small-finance-bank/"
+      }
+    },
+    {
+      "issuer": "AU Small Finance Bank",
+      "card_name": "AU Xcite",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.002,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.2%",
+        "reward_rate_max_raw": "3%",
+        "benefits_raw": "railway lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/au-small-finance-bank/"
+      }
+    },
+    {
+      "issuer": "Federal Bank",
+      "card_name": "Federal Bank Celesta",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0025,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.25%",
+        "reward_rate_max_raw": "0.75%",
+        "benefits_raw": "Domestic + International lounge, fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/federal-bank/"
+      }
+    },
+    {
+      "issuer": "Fintech",
+      "card_name": "Scapia",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.02,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "2%",
+        "reward_rate_max_raw": "4%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/fintech/"
+      }
+    },
+    {
+      "issuer": "Fintech",
+      "card_name": "Jupiter EDGE+",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.01,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "1%",
+        "reward_rate_max_raw": "10%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/fintech/"
+      }
+    },
+    {
+      "issuer": "Fintech",
+      "card_name": "Kiwi RuPay",
+      "card_type": "Credit",
+      "network": "RuPay",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.0125,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "1.25%",
+        "reward_rate_max_raw": "5%",
+        "benefits_raw": "Domestic lounge",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/fintech/"
+      }
+    },
+    {
+      "issuer": "Fintech",
+      "card_name": "OneCard",
+      "card_type": "Credit",
+      "network": "Visa",
+      "annual_fee": 0,
+      "reward_rules": [
+        {
+          "category": "all",
+          "channels": [
+            "online",
+            "offline",
+            "app",
+            "upi",
+            "pos"
+          ],
+          "rate": 0.002,
+          "point_value": 1,
+          "cap_type": null,
+          "cap_amount": null,
+          "priority": 1,
+          "exclusions": null
+        }
+      ],
+      "milestone_bonuses": [],
+      "metadata": {
+        "source": "kimi_workbook",
+        "source_last_updated": "2026-02-19",
+        "joining_fee_raw": "LTF",
+        "annual_fee_raw": "LTF",
+        "reward_rate_min_raw": "0.2%",
+        "reward_rate_max_raw": "1%",
+        "benefits_raw": "fuel surcharge waiver",
+        "caps_raw": "",
+        "exclusions_raw": "",
+        "lounge_access_raw": "",
+        "milestones_raw": "",
+        "workbook_card_url": "https://cardmaven.in/card-issuer/fintech/"
+      }
+    }
+  ],
+  "featured_cards": [
+    {
+      "rank": 1,
+      "issuer": "HDFC Bank",
+      "card_name": "Infinia Metal Edition"
+    },
+    {
+      "rank": 2,
+      "issuer": "HDFC Bank",
+      "card_name": "Diners Club Black Metal Edition"
+    },
+    {
+      "rank": 3,
+      "issuer": "Axis Bank",
+      "card_name": "Atlas"
+    },
+    {
+      "rank": 4,
+      "issuer": "SBI Card",
+      "card_name": "CASHBACK"
+    },
+    {
+      "rank": 5,
+      "issuer": "American Express",
+      "card_name": "Platinum Travel"
+    },
+    {
+      "rank": 6,
+      "issuer": "Axis Bank",
+      "card_name": "Magnus"
+    },
+    {
+      "rank": 7,
+      "issuer": "American Express",
+      "card_name": "Membership Rewards Credit Card"
+    },
+    {
+      "rank": 8,
+      "issuer": "American Express",
+      "card_name": "Gold Card"
+    },
+    {
+      "rank": 9,
+      "issuer": "HSBC",
+      "card_name": "TravelOne"
+    },
+    {
+      "rank": 10,
+      "issuer": "HSBC",
+      "card_name": "Premier"
+    },
+    {
+      "rank": 11,
+      "issuer": "HSBC",
+      "card_name": "Live+"
+    },
+    {
+      "rank": 12,
+      "issuer": "HDFC Bank",
+      "card_name": "Regalia Gold"
+    },
+    {
+      "rank": 13,
+      "issuer": "HDFC Bank",
+      "card_name": "Millennia"
+    },
+    {
+      "rank": 14,
+      "issuer": "HDFC Bank",
+      "card_name": "MoneyBack Plus"
+    },
+    {
+      "rank": 15,
+      "issuer": "HDFC Bank",
+      "card_name": "Swiggy"
+    },
+    {
+      "rank": 16,
+      "issuer": "HDFC Bank",
+      "card_name": "Tata Neu Infinity"
+    },
+    {
+      "rank": 17,
+      "issuer": "HDFC Bank",
+      "card_name": "Marriott Bonvoy"
+    },
+    {
+      "rank": 18,
+      "issuer": "ICICI Bank",
+      "card_name": "Emeralde Private Metal"
+    },
+    {
+      "rank": 19,
+      "issuer": "ICICI Bank",
+      "card_name": "Sapphiro"
+    },
+    {
+      "rank": 20,
+      "issuer": "ICICI Bank",
+      "card_name": "Amazon Pay"
+    },
+    {
+      "rank": 21,
+      "issuer": "RBL Bank",
+      "card_name": "World Safari"
+    },
+    {
+      "rank": 22,
+      "issuer": "Federal Bank",
+      "card_name": "Scapia"
+    },
+    {
+      "rank": 23,
+      "issuer": "Axis Bank",
+      "card_name": "Airtel"
+    },
+    {
+      "rank": 24,
+      "issuer": "Axis Bank",
+      "card_name": "ACE"
+    },
+    {
+      "rank": 25,
+      "issuer": "Axis Bank",
+      "card_name": "Flipkart"
+    }
+  ]
+}

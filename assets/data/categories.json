@@ -1,0 +1,152 @@
+{
+  "version": "2026-02-14",
+  "categories": [
+    {
+      "id": "dining",
+      "name": "Dining",
+      "description": "Restaurants, cafes, QSR, food delivery",
+      "parent_category": null,
+      "common_mccs": ["5812", "5814"]
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "description": "Supermarkets, kirana stores, online grocery",
+      "parent_category": null,
+      "common_mccs": ["5411", "5422", "5499"]
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "description": "Petrol pumps, gas stations",
+      "parent_category": null,
+      "common_mccs": ["5541", "5542"]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "description": "Airlines, hotels, cab services, travel booking",
+      "parent_category": null,
+      "common_mccs": ["3000-3299", "4511", "7011"]
+    },
+    {
+      "id": "travel-airlines",
+      "name": "Airlines",
+      "description": "Flight bookings, airline tickets",
+      "parent_category": "travel",
+      "common_mccs": ["4511"]
+    },
+    {
+      "id": "travel-hotels",
+      "name": "Hotels",
+      "description": "Hotel bookings, accommodation",
+      "parent_category": "travel",
+      "common_mccs": ["7011"]
+    },
+    {
+      "id": "travel-cabs",
+      "name": "Cab Services",
+      "description": "Uber, Ola, taxi services",
+      "parent_category": "travel",
+      "common_mccs": ["4121"]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "description": "Movies, streaming, concerts, events",
+      "parent_category": null,
+      "common_mccs": ["7832", "7841", "5815"]
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "description": "Electricity, gas, water, broadband, mobile recharge",
+      "parent_category": null,
+      "common_mccs": ["4814", "4816", "4899", "4900"]
+    },
+    {
+      "id": "online-shopping",
+      "name": "Online Shopping",
+      "description": "E-commerce platforms, online retail",
+      "parent_category": null,
+      "common_mccs": ["5999"]
+    },
+    {
+      "id": "department-stores",
+      "name": "Department Stores",
+      "description": "Malls, retail chains, apparel stores",
+      "parent_category": null,
+      "common_mccs": ["5311", "5651", "5691"]
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "description": "Premium payments, insurance services",
+      "parent_category": null,
+      "common_mccs": ["6300"]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "School fees, course fees, online education",
+      "parent_category": null,
+      "common_mccs": ["8211", "8220", "8299"]
+    },
+    {
+      "id": "health",
+      "name": "Health & Medical",
+      "description": "Hospitals, pharmacies, medical expenses",
+      "parent_category": null,
+      "common_mccs": ["5912", "8011", "8021", "8062"]
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "description": "Consumer electronics, gadgets, appliances",
+      "parent_category": null,
+      "common_mccs": ["5732", "5734", "5946"]
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion & Apparel",
+      "description": "Clothing, footwear, accessories",
+      "parent_category": null,
+      "common_mccs": ["5611", "5621", "5631", "5651", "5661", "5691"]
+    },
+    {
+      "id": "telecom",
+      "name": "Telecom",
+      "description": "Mobile recharge, DTH, broadband",
+      "parent_category": null,
+      "common_mccs": ["4814", "4816"]
+    },
+    {
+      "id": "government",
+      "name": "Government Services",
+      "description": "Tax payments, government fees",
+      "parent_category": null,
+      "common_mccs": ["9399"]
+    },
+    {
+      "id": "rent",
+      "name": "Rent Payment",
+      "description": "Monthly rent payments",
+      "parent_category": null,
+      "common_mccs": ["6513"]
+    },
+    {
+      "id": "jewellery",
+      "name": "Jewellery",
+      "description": "Gold, silver, precious stones",
+      "parent_category": null,
+      "common_mccs": ["5094", "5944"]
+    },
+    {
+      "id": "wallet",
+      "name": "Wallet & UPI",
+      "description": "Digital wallets, UPI transactions",
+      "parent_category": null,
+      "common_mccs": ["6540"]
+    }
+  ]
+}
